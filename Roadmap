@@ -11,6 +11,7 @@ homelab-project/
 │  ├─ 05_observability.md
 │  ├─ 06_security_backups.md
 │  └─ portfolio.md
+
 ├─ projects/basic-stack/
 ├─ k8s/manifests/
 ├─ charts/
